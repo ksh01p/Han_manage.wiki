@@ -7,9 +7,6 @@
 ## 1. 목차
 
 ***
-### 1. Home
-
-***
 
 ### 1.기능
 ###    [서비스 상세](https://github.com/ksh01p/2023OSSL_project/wiki/서비스-상세)
