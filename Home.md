@@ -4,11 +4,7 @@
 
 ***
 
-## 1. 목차
-
-***
-
-### 1.기능
+## 1.기능
 ###    [서비스 상세](https://github.com/ksh01p/2023OSSL_project/wiki/서비스-상세)
 ###    [기능 구현](https://github.com/ksh01p/2023OSSL_project/wiki/기능-구현)
 ###    [MD_사용자_가이드](https://github.com/ksh01p/2023OSSL_project/wiki/MD_사용자_가이드)
@@ -16,7 +12,7 @@
 ***
 ### 2.협업
 ###   [개발일지](https://github.com/ksh01p/2023OSSL_project/wiki/개발-일지)
-###   프로젝트 참여자
+##   [프로젝트 참여자](https://github.com/ksh01p/2023OSSL_project/wiki/프로젝트_참여자)
 
 ***
 ### MADE BY_
