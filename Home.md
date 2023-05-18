@@ -1,6 +1,9 @@
 
-#  **Han Manage**
-## 학생 정보 시스템
+#  **Han Manage(학생 정보 시스템)**
+
+
+![tablet-1075790_640](https://github.com/ksh01p/2023OSSL_project/assets/114472498/49bd04ad-53bd-4358-b314-2192a91a2002)
+
 
 ***
 
