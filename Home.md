@@ -12,7 +12,6 @@
 ###    [서비스 상세](https://github.com/ksh01p/2023OSSL_project/wiki/서비스-상세)
 ###    [기능 구현](https://github.com/ksh01p/2023OSSL_project/wiki/기능-구현)
 ###    [MD_사용자_가이드](https://github.com/ksh01p/2023OSSL_project/wiki/MD_사용자_가이드)
-###    +자주_묻는_질문
 
 ***
 ### 2.협업
