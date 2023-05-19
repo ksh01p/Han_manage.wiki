@@ -58,7 +58,7 @@
 
 
 # 8️⃣ 학생 한 명 추첨하기
-<img width="250" alt="학생 추첨 기능" src="https://github.com/ksh01p/2023OSSL_project/assets/114472498/f142a606-c774-437e-ab6b-3b0e8f122466">
+<img width="735" alt="학생 추첨 기능" src="https://github.com/ksh01p/2023OSSL_project/assets/114472498/202871ae-b12e-4993-94b5-8d551317c373">
 
 ### 저장된 학생들 중 한명을 랜덤하게 추첨하는 기능
 
