@@ -14,7 +14,7 @@
 
 ***
 
-## 2. UI
+## 2. [UI](https://github.com/ksh01p/2023OSSL_project/wiki/UI-UX)
 
 ***
 ## 3.협업
