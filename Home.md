@@ -13,7 +13,11 @@
 ###    [MD_사용자_가이드](https://github.com/ksh01p/2023OSSL_project/wiki/MD_사용자_가이드)
 
 ***
-### 2.협업
+
+## 2. UI
+
+***
+## 3.협업
 ###   [개발일지](https://github.com/ksh01p/2023OSSL_project/wiki/개발-일지)
 ###   [프로젝트 참여자](https://github.com/ksh01p/2023OSSL_project/wiki/프로젝트_참여자)
 
